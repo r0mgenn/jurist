@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контакты: Алексей Викторович Орлов, частный юрист. Связь по телефону и в мессенджере, адрес офиса, карта с отметкой входа.">
+  <title>Контакты — Алексей Викторович Орлов, частный юрист</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Алексей Викторович Орлов — на главную">
+        <span class="brand__logo" aria-hidden="true">АО<span>логотип</span></span>
+        <span class="brand__text">
+          <span class="brand__name">Алексей Викторович Орлов</span>
+          <span class="brand__role">Частный юрист</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="index.html">Главная</a>
+        <a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a>
+        <a class="button" href="index.html#zayavka">Оставить заявку</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Связь</span>
+        <h1 class="page-title">Контакты</h1>
+        <p class="page-intro">Напишите или позвоните, чтобы уточнить стоимость и формат консультации. Для первого обращения достаточно кратко описать вопрос — документы прикладывать не нужно.</p>
+
+        <div class="contacts-grid contacts-grid--offset">
+          <div class="contacts-card">
+            <h2>Алексей Викторович Орлов</h2>
+            <p class="contacts-card__role">Частный юрист</p>
+            <ul class="contacts-list">
+              <li>
+                <span class="contacts-list__label">Телефон</span>
+                <span class="placeholder-inline">[номер]</span>
+              </li>
+              <li>
+                <span class="contacts-list__label">Мессенджер</span>
+                <span class="placeholder-inline">[название и ссылка]</span>
+              </li>
+              <li>
+                <span class="contacts-list__label">Адрес офиса</span>
+                <span class="placeholder-inline">[город, улица, дом, офис]</span>
+              </li>
+            </ul>
+            <a class="button" href="index.html#zayavka">Оставить заявку</a>
+          </div>
+
+          <div class="map-placeholder" role="img" aria-label="Заглушка: карта с отметкой входа">
+            <span class="map-placeholder__pin" aria-hidden="true">●</span>
+            <span class="map-placeholder__caption">[Карта с отметкой входа]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__name">Алексей Викторович Орлов</p>
+          <p>Частный юрист · семейные и наследственные вопросы</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Главная</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="index.html#zayavka">Оставить заявку</a>
+        </div>
+      </div>
+      <div class="site-footer__bottom">© <span id="year">2026</span> Алексей Викторович Орлов</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

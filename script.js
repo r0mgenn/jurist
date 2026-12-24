@@ -93,8 +93,8 @@
     }
 
     var payload = {
-      name: name.value.trim(),
-      phone: phoneInput.value.trim(),
+      // name: name.value.trim(),
+      // phone: phoneInput.value.trim(),
       topic: topic.value.trim(),
       details: document.getElementById('details').value.trim(),
       page: window.location.href

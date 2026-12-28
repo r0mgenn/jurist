@@ -616,6 +616,56 @@ a:focus-visible {
   display: none !important;
 }
 
+/* Стоимость */
+.price-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.price-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+}
+
+.price-table th,
+.price-table td {
+  padding: 18px 20px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.price-table th {
+  background: var(--bg-light);
+  color: var(--navy-dark);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+}
+
+.price-table td {
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.price-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.price-table th:last-child,
+.price-table td:last-child {
+  width: 220px;
+  white-space: nowrap;
+  color: var(--navy-dark);
+  font-weight: 600;
+}
+
 /* Отзывы */
 .reviews-grid {
   display: grid;

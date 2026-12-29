@@ -362,6 +362,39 @@ a:focus-visible {
   max-width: 240px;
 }
 
+.scroll-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 28px auto 0;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.scroll-hint:hover,
+.scroll-hint:focus-visible {
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.scroll-hint svg {
+  flex: 0 0 auto;
+  animation: bob 1.8s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+#situatsii {
+  scroll-margin-top: 96px;
+}
+
 /* Ситуации */
 .quotes-grid {
   display: grid;
